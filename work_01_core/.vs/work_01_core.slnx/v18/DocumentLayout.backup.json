@@ -1,0 +1,391 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\viewcomponents\\chocolatelistviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\viewcomponents\\chocolatelistviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\chocolate\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\chocolate\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\brands\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\brands\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\models\\dbmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\shared\\components\\chocolatelist\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\shared\\components\\chocolatelist\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\controllers\\chocolatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\controllers\\chocolatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\role\\assignrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\role\\assignrole.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\views\\role\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|d:\\project\\core_1290595\\core_1290595\\core_1290595\\core_1290595\\work_01_core\\work_01_core\\data\\migrations\\20260213164958_scripta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48516770-B510-40CF-C26B-BF318457E3EC}|work_01_core\\work_01_core.csproj|solutionrelative:work_01_core\\data\\migrations\\20260213164958_scripta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 18,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Brands\\Index.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Brands\\Index.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Brands\\Index.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Brands\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T04:16:16.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T04:15:47.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Chocolate\\Index.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Chocolate\\Index.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Chocolate\\Index.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Chocolate\\Index.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwD8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-17T17:14:26.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbModels.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Models\\DbModels.cs",
+              "RelativeDocumentMoniker": "work_01_core\\Models\\DbModels.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Models\\DbModels.cs",
+              "RelativeToolTip": "work_01_core\\Models\\DbModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T19:54:47.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChocolateListViewComponent.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\ViewComponents\\ChocolateListViewComponent.cs",
+              "RelativeDocumentMoniker": "work_01_core\\ViewComponents\\ChocolateListViewComponent.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\ViewComponents\\ChocolateListViewComponent.cs",
+              "RelativeToolTip": "work_01_core\\ViewComponents\\ChocolateListViewComponent.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T18:20:45.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\_ViewImports.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T06:46:02.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Program.cs",
+              "RelativeDocumentMoniker": "work_01_core\\Program.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Program.cs",
+              "RelativeToolTip": "work_01_core\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:50:19.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\appsettings.json",
+              "RelativeDocumentMoniker": "work_01_core\\appsettings.json",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\appsettings.json",
+              "RelativeToolTip": "work_01_core\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-19T06:55:40.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-19T07:04:16.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChocolatesController.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Controllers\\ChocolatesController.cs",
+              "RelativeDocumentMoniker": "work_01_core\\Controllers\\ChocolatesController.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Controllers\\ChocolatesController.cs",
+              "RelativeToolTip": "work_01_core\\Controllers\\ChocolatesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:10:31.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Shared\\Components\\ChocolateList\\Default.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Shared\\Components\\ChocolateList\\Default.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Shared\\Components\\ChocolateList\\Default.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Shared\\Components\\ChocolateList\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-14T11:30:21.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "work_01_core\\Controllers\\RoleController.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "work_01_core\\Controllers\\RoleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T17:49:24.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACEAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T18:26:58.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AssignRole.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Role\\AssignRole.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Role\\AssignRole.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Role\\AssignRole.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Role\\AssignRole.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T18:52:56.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Role\\Index.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Views\\Role\\Index.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Views\\Role\\Index.cshtml",
+              "RelativeToolTip": "work_01_core\\Views\\Role\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T17:51:20.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "work_01_core\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T17:44:03.774Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-13T17:11:58.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "work_01_core\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAWwGQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T17:25:02.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260213164958_ScriptA.cs",
+              "DocumentMoniker": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Data\\Migrations\\20260213164958_ScriptA.cs",
+              "RelativeDocumentMoniker": "work_01_core\\Data\\Migrations\\20260213164958_ScriptA.cs",
+              "ToolTip": "D:\\project\\Core_1290595\\Core_1290595\\Core_1290595\\Core_1290595\\work_01_core\\work_01_core\\Data\\Migrations\\20260213164958_ScriptA.cs",
+              "RelativeToolTip": "work_01_core\\Data\\Migrations\\20260213164958_ScriptA.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:49:58.482Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 50,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

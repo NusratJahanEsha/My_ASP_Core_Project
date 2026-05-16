@@ -1,0 +1,35 @@
+﻿@model IEnumerable<work_01_core.Models.Chocolate>
+
+<h3 class="text-center mb-3">All Chocolate Information</h3>
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Picture</th>
+            <th>Name</th>
+            <th>Brand</th>
+            <th>Category</th>
+            <th>Price</th>
+            <th>Sugar Free</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach( var item in Model )
+        {
+            <tr>
+                <td>
+                    <img src="~/Images/@item.Picture" width="50" height="50" class="rounded" />
+                </td>
+                <td>@item.Name</td>
+                <td>@item.Brand?.BrandName</td>
+                <td>@item.Category?.CategoryName</td>
+                <td>@item.Price.ToString("C")</td>
+                <td>@(item.IsSugerFree ? "Yes" : "No")</td>
+                <td>
+                    <button class="btn btn-sm btn-info" onclick="editItem(@item.ChocolateId)">Edit</button>
+                    <button class="btn btn-sm btn-danger" onclick="deleteItem(@item.ChocolateId)">Delete</button>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
